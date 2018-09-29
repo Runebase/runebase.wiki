@@ -1,1 +1,1 @@
-Staking Guide
+Staking is as easy as π with runebase.
