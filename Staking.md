@@ -1,1 +1,1 @@
-Staking is as easy as _**𝛑**_ with runebase.
+Staking is as easy as 𝛑 with runebase.
